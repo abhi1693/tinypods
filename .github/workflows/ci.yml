@@ -10,8 +10,9 @@ concurrency:
   cancel-in-progress: true
 jobs:
   python:
-    uses: abhi1693/actions/.github/workflows/python-ci.yml@4bc25a3100cbfbece517ddad161d59d13c029675
+    uses: abhi1693/actions/.github/workflows/python-ci.yml@4f96f7f9f779f7d407e50c49e83bfd8a993487a5 # v1.2.0
     with:
+      enable-cache: true
       python-version: "3.13"
       uv-version: "0.12.21"
       sync-command: uv sync --locked --all-packages --no-editable
